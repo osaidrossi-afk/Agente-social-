@@ -1,0 +1,24 @@
+{
+  "brand": {
+    "name": "Atelier Digitale",
+    "tone": "tono positivo, concreto e vicino al cliente",
+    "hashtags": ["#AtelierDigitale", "#CresciConNoi"],
+    "call_to_action": "Prenota una call gratuita su atelierdigitale.example/book"
+  },
+  "channels": [
+    {
+      "name": "LinkedIn",
+      "type": "mock",
+      "config": {
+        "log_dir": "logs"
+      }
+    },
+    {
+      "name": "Instagram",
+      "type": "mock",
+      "config": {
+        "log_dir": "logs"
+      }
+    }
+  ]
+}
